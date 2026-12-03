@@ -1,0 +1,52 @@
+{
+    "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+            "donneur",
+            "produit",
+            "categorie",
+            "quantite",
+            "dateReception"
+        ],
+        "properties": {
+            "donneur": {
+                "bsonType": "string",
+                "maxLength": 100
+            },
+            "produit": {
+                "bsonType": "string",
+                "minLength": 1,
+                "maxLength": 40
+            },
+            "categorie": {
+                "bsonType": "string",
+                "enum": [
+                    "construction",
+                    "créatif",
+                    "déguisement et action",
+                    "figurine et collection",
+                    "imaginaire",
+                    "jeu de société",
+                    "livre et audio",
+                    "peluche",
+                    "plein air et nature",
+                    "poupée",
+                    "puzzle",
+                    "sciences et éducatif",
+                    "sport",
+                    "véhicule",
+                    "électronique",
+                    "autre"
+                ]
+            },
+            "quantite": {
+                "bsonType": "int",
+                "minimum": 1,
+                "maximum": 99999
+            },
+            "dateReception": {
+                "bsonType": "date"
+            }
+        }
+    }
+}
